@@ -1,0 +1,25 @@
+discord.py>=2.6
+jishaku
+aiosqlite
+aiohttp
+aiofiles
+PyYAML
+python-dotenv
+colorama
+psutil
+requests
+httpx
+pytz
+python-dateutil
+Pillow
+numpy
+wavelink>=2.0.0
+mcstatus
+openai
+google-generativeai
+duckduckgo-search==6.3.6
+deep-translator==1.11.4
+langdetect
+gTTS
+chess
+audioop-lts; python_version >= "3.13"
