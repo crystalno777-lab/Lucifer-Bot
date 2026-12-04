@@ -9,9 +9,9 @@ COLOR = 0x5B1A8F
 
 # category -> (emoji, short description)
 CATEGORIES = {
-    "Security": ("🔒", "Automod • Antinuke • Antiraid"),
-    "Moderation": ("🛡️", "Manage server moderation settings"),
-    "Logging": ("📜", "Audit logs and server events"),
+    "Security": ("<:emoji_5:1578328071608737812>", "Automod • Antinuke • Antiraid"),
+    "Moderation": ("<:emoji_4:1578327844772249632>", "Manage server moderation settings"),
+    "Logging": ("<:emoji_7:1578328334499188868>", "Audit logs and server events"),
     "Utility": (":emoji_6:", "Server utility tools"),
     "Media": ("<:emoji_3:1578327788778291281>", "Media management"),
     "Features": ("<:emoji_2:1578327585732038716>", "Leveling • Welcomer • Tickets • Giveaways • Social Alerts • Invite Tracker • Sticky"),
