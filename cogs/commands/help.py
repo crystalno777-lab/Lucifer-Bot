@@ -12,10 +12,10 @@ CATEGORIES = {
     "Security": ("🔒", "Automod • Antinuke • Antiraid"),
     "Moderation": ("🛡️", "Manage server moderation settings"),
     "Logging": ("📜", "Audit logs and server events"),
-    "Utility": ("⚙️", "Server utility tools"),
-    "Media": ("🖼️", "Media management"),
-    "Features": ("✨", "Leveling • Welcomer • Tickets • Giveaways • Social Alerts • Invite Tracker • Sticky"),
-    "Games": ("🎮", "Entertainment modules"),
+    "Utility": (":emoji_6:", "Server utility tools"),
+    "Media": ("<:emoji_3:1578327788778291281>", "Media management"),
+    "Features": ("<:emoji_2:1578327585732038716>", "Leveling • Welcomer • Tickets • Giveaways • Social Alerts • Invite Tracker • Sticky"),
+    "Games": ("<:emoji_1:1578327416428830802>", "Entertainment modules"),
 }
 
 KEY_FEATURES = [
