@@ -12,7 +12,7 @@ BotName    = BRAND_NAME
 SUPPORT_URL = os.getenv("SUPPORT_URL", "https://discord.com")
 server     = SUPPORT_URL
 serverLink = SUPPORT_URL
-FOOTER_TEXT = "Developed by Shivam / Zector"
+FOOTER_TEXT = "Developed by Crystala"
 
 
 # ── Owner / Staff IDs ─────────────────────────────────────────────────────────
