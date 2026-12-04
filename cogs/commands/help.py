@@ -103,19 +103,19 @@ class HelpView(discord.ui.View):
             return False
         return True
 
-    @discord.ui.button(label="Prev", emoji="◀️", style=discord.ButtonStyle.secondary, row=1)
+    @discord.ui.button(label="Prev", emoji="<:emoji_9:1578330238084063253>", style=discord.ButtonStyle.secondary, row=1)
     async def prev_btn(self, interaction: discord.Interaction, button: discord.ui.Button):
         self.page = (self.page - 1) % len(self.pages)
         await interaction.response.edit_message(embed=self.current_embed(), view=self)
 
-    @discord.ui.button(label="Home", emoji="🏠", style=discord.ButtonStyle.primary, row=1)
+    @discord.ui.button(label="Home", emoji="<:emoji_10:1578330253661700176>", style=discord.ButtonStyle.primary, row=1)
     async def home_btn(self, interaction: discord.Interaction, button: discord.ui.Button):
         self.category = None
         self.pages, self.page = [], 0
         self._sync_buttons()
         await interaction.response.edit_message(embed=self.current_embed(), view=self)
 
-    @discord.ui.button(label="Next", emoji="▶️", style=discord.ButtonStyle.secondary, row=1)
+    @discord.ui.button(label="Next", emoji="<:emoji_8:1578330220493013032>", style=discord.ButtonStyle.secondary, row=1)
     async def next_btn(self, interaction: discord.Interaction, button: discord.ui.Button):
         self.page = (self.page + 1) % len(self.pages)
         await interaction.response.edit_message(embed=self.current_embed(), view=self)
