@@ -63,7 +63,7 @@ def create_stats_content(stats_data, selected):
         "Team Info": (
             "There is only one person who made me. Thanks to him ❤️.\n\n"
             f"**{LUCIFER_OWNER} Main Owner**\n"
-            "Shivam / Zector"
+            "Crystala"
         ),
         "Code Info": (
             f"**{LUCIFER_SEARCH} Codebase Overview**\n\n"
